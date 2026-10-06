@@ -26,26 +26,26 @@ No dependencies — Python 3.10+.
 Landing page: <https://danyblitz-bit.github.io/issue-gate/> · machine-readable summary: [`llms.txt`](docs/llms.txt)
 
 ```bash
-git clone https://github.com/danyblitz-bit/issue-gate.git
-cd issue-gate
+pip install issue-gate
+# (or: git clone https://github.com/danyblitz-bit/issue-gate.git && cd issue-gate)
 
 # See the diff, write nothing
-python __main__.py /path/to/repo --dry-run
+issuegate /path/to/repo --dry-run
 
 # A Node library, questions routed to Discussions
-python __main__.py ~/code/my-lib --discussions
+issuegate ~/code/my-lib --discussions
 
 # Add contact links, then write
-python __main__.py ~/code/my-lib \
+issuegate ~/code/my-lib \
   --docs https://mylib.dev/docs \
   --upstream https://github.com/vendor/base-lib \
   --discussions
 
 # Print the generated files in full
-python __main__.py ~/code/my-lib --verbose
+issuegate ~/code/my-lib --verbose
 
 # Verify the tool works on your machine
-python __main__.py --self-check
+issuegate --self-check
 ```
 
 Then push and open `/issues/new/choose` on the repo to see the gate.
@@ -91,7 +91,7 @@ Issue Gate is free and open source. Like it?
 Found a bug or something weird? Run:
 
 ```bash
-python __main__.py --report
+issuegate --report
 ```
 
 This opens a pre-filled email. Send it and I'll get notified automatically.
