@@ -38,6 +38,7 @@ body:
       render: markdown
       value: |
           - OS:
+          - Python:
     validations:
       required: true
   - type: textarea
