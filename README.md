@@ -88,19 +88,7 @@ Issue Gate is free and open source. Like it?
 
 ## Report a bug
 
-Found a bug or something weird? Run:
-
-```bash
-issuegate --report
-```
-
-This opens a pre-filled email. Send it and I'll get notified automatically.
-
-You can also email **danyblitz@googlemail.com** directly. Use the subject format:
-
-```
-[TOOL-REPORT] issue-gate <what happened>
-```
+[Open an issue](https://github.com/danyblitz-bit/issue-gate/issues/new/choose) with your version, operating system, reproduction steps and the expected and actual results. Use a synthetic example. Keep personal files, configurations, tokens and sensitive logs out of public reports.
 
 ## License
 
