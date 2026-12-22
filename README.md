@@ -1,14 +1,10 @@
 # Issue Gate
 
-GitHub issue forms and a chooser config that make "doesn't work" impossible to file without a reproduction. No dependencies, no API keys, no bot.
+Generate native GitHub issue forms with a required field for steps to reproduce a bug. Issue Gate checks for existing templates before writing any file.
 
-## Why
+## How it works
 
-GitHub already ships this gate, for free: YAML issue forms plus `.github/ISSUE_TEMPLATE/config.yml` with `blank_issues_enabled: false`, which removes the blank-issue bypass. The problem is that nobody sets it up, and the default bug form GitHub ships has **Steps To Reproduce marked `required: false`** — so a useless report walks straight through the form and lands on a maintainer anyway.
-
-Issue Gate writes those same native files with the fields that actually cost maintainer time marked required, prefills the environment block for the ecosystems your repo uses, and orders the contact links so questions get routed to docs, upstream, or Discussions instead of the tracker.
-
-Nothing to install on the contributor's side. No bot. No AI.
+The generator creates a bug report form, a feature request form and a chooser configuration. It can add a question form or direct users to Discussions. Review the proposed changes with `--dry-run` and commit the files you want to use.
 
 ## Used on
 
@@ -19,15 +15,20 @@ Running on our own public repos, merged as PRs:
 - [danyblitz-bit/pdf-metaclean](https://github.com/danyblitz-bit/pdf-metaclean/pull/1) (Python)
 - [danyblitz-bit/photo-metaclean](https://github.com/danyblitz-bit/photo-metaclean/pull/1) (Python)
 
-## Install & Run
+## Install and run
 
-No dependencies — Python 3.10+.
+On macOS or Linux with [Homebrew](https://github.com/danyblitz-bit/homebrew-tap), run `brew install danyblitz-bit/tap/issue-gate`.
 
-Landing page: <https://danyblitz-bit.github.io/issue-gate/> · machine-readable summary: [`llms.txt`](docs/llms.txt)
+To install the Python package from [this release](https://github.com/danyblitz-bit/issue-gate/releases/tag/v1.0.1), run the following command in a virtual environment.
 
-```bash
-pip install issue-gate
-# (or: git clone https://github.com/danyblitz-bit/issue-gate.git && cd issue-gate)
+```sh
+python -m pip install https://github.com/danyblitz-bit/issue-gate/releases/download/v1.0.1/issue_gate-1.0.1-py3-none-any.whl
+```
+
+### Examples
+
+```sh
+issuegate --version
 
 # See the diff, write nothing
 issuegate /path/to/repo --dry-run
@@ -78,13 +79,6 @@ Two manual steps GitHub does not do for you: **create the labels** (`needs-triag
 ## Why `required: true` and not a bot
 
 GitHub enforces a required form field at submit time, before the issue exists. A triage bot has to run afterwards, costs money per issue, and is exactly the "hostile gate" maintainers complain about — a comment bot telling someone their issue is invalid. The form just asks once, politely, and GitHub does the rest.
-
-## Support the Project
-
-Issue Gate is free and open source. Like it?
-
-- [Get your site audited — €49](https://danyblitz.gumroad.com/l/jsuyla) — I run the audit and send you the fixes
-- [Buy me a coffee](https://danyblitz.gumroad.com/l/hrvpiu) — one-time support
 
 ## Report a bug
 

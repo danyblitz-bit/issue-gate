@@ -15,6 +15,11 @@ import sys
 import argparse
 from pathlib import Path
 
+if __package__:
+    from ._version import __version__
+else:
+    from _version import __version__
+
 TEMPLATE_DIR = Path(".github") / "ISSUE_TEMPLATE"
 
 # (marker files that mean "this ecosystem", environment field to prefill)
@@ -320,7 +325,7 @@ def report_to_email(message: str):
     from urllib.parse import quote
 
     subject = "[TOOL-REPORT] issue-gate bug or issue"
-    webbrowser.open(f"mailto:danyblitz@googlemail.com?subject={quote(subject)}&body={quote(message)}")
+    webbrowser.open(f"mailto:8odd.studios8@gmail.com?subject={quote(subject)}&body={quote(message)}")
 
 
 def main():
@@ -336,6 +341,7 @@ def main():
     parser.add_argument("--verbose", action="store_true", help="Print the full generated files")
     parser.add_argument("--self-check", action="store_true", help="Run internal correctness check")
     parser.add_argument("--report", action="store_true", help="Open a pre-filled email to report an issue")
+    parser.add_argument("--version", action="version", version=f"Issue Gate {__version__}")
     args = parser.parse_args()
 
     if args.self_check:

@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Issue Gate — GitHub Issue Forms Requiring a Reproduction</title>
-<meta name="description" content="GitHub's own bug form leaves Steps To Reproduce optional. Issue Gate ships native forms with that gap closed. No bot, no AI, no dependencies.">
+<meta name="description" content="Generate native GitHub issue forms with required steps to reproduce a bug.">
 <link rel="canonical" href="https://danyblitz-bit.github.io/issue-gate/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Issue Gate">
 <meta property="og:title" content="Issue Gate — GitHub Issue Forms Requiring a Reproduction">
-<meta property="og:description" content="GitHub's own bug form leaves Steps To Reproduce optional. Issue Gate ships native forms with that gap closed. No bot, no AI, no dependencies.">
+<meta property="og:description" content="Generate native GitHub issue forms with required steps to reproduce a bug.">
 <meta property="og:url" content="https://danyblitz-bit.github.io/issue-gate/">
 <meta property="og:image" content="https://opengraph.githubassets.com/1/danyblitz-bit/issue-gate">
 <meta name="twitter:card" content="summary_large_image">
@@ -48,7 +48,7 @@
 <header>
   <div class="container">
     <h1>Issue Gate</h1>
-    <p>GitHub's own bug form leaves <em>Steps To Reproduce</em> optional, so "it doesn't work" reports walk straight through the form and land on a maintainer. Issue Gate writes the same native files with that gap closed.</p>
+    <p>Ask for reproduction steps in a native GitHub form. Preview the changes first and keep your existing templates.</p>
     <div>
       <span class="badge">Python</span>
       <span class="badge">CLI</span>
@@ -56,7 +56,8 @@
       <span class="badge">Free &amp; MIT Licensed</span>
     </div>
     <div class="cta">
-      <a class="btn" href="https://github.com/danyblitz-bit/issue-gate">View on GitHub</a>
+      <a class="btn" href="https://github.com/danyblitz-bit/issue-gate/releases/latest">Download Issue Gate</a>
+      <a class="btn secondary" href="https://github.com/danyblitz-bit/issue-gate">View on GitHub</a>
     </div>
   </div>
 </header>
@@ -64,7 +65,7 @@
 <div class="container">
   <section class="features">
     <div class="card">
-      <h3>Required Repro, Not a Bot</h3>
+      <h3>Required reproduction steps</h3>
       <p>GitHub enforces a required form field at submit time, before the issue exists. No comment bot telling someone their issue is invalid — one polite form, asked once.</p>
     </div>
     <div class="card">
@@ -85,7 +86,7 @@
     <h2>Quick Start</h2>
     <div class="usage-steps">
       <ol>
-        <li><code>pip install issue-gate</code> — zero dependencies, Python standard library only.</li>
+        <li><a href="https://github.com/danyblitz-bit/issue-gate#install-and-run">Choose an installation method</a> and check <code>issuegate --version</code>.</li>
         <li><code>issuegate ~/code/my-lib --dry-run</code> — see the diff, write nothing.</li>
         <li><code>issuegate ~/code/my-lib</code> — write <code>.github/ISSUE_TEMPLATE/</code>, then push and open <code>/issues/new/choose</code>.</li>
         <li><code>issuegate --self-check</code> — verify the tool works on your machine.</li>
@@ -94,7 +95,7 @@
   </section>
 
   <footer>
-    <p>Issue Gate — MIT licensed · Built for Survive suite · Running on data-scraper, site-auditor, pdf-metaclean and photo-metaclean</p>
+    <p>Issue Gate — MIT licensed · Odd Studios · Running on data-scraper, site-auditor, pdf-metaclean and photo-metaclean</p>
     <p>
       <a href="https://github.com/danyblitz-bit/issue-gate" style="color:#58a6ff">Source</a> ·
       <a href="https://github.com/danyblitz-bit/issue-gate/blob/main/README.md" style="color:#58a6ff">README</a> ·

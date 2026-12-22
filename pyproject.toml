@@ -1,15 +1,15 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "issue-gate"
-version = "1.0.0"
-description = "GitHub issue forms that require a reproduction — stop low-effort issues at the door."
+version = "1.0.1"
+description = "Generate GitHub issue forms that require steps to reproduce a bug."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
-authors = [{ name = "Danilo Fortunato" }]
+authors = [{ name = "Odd Studios" }]
 keywords = [
     "github",
     "issues",
